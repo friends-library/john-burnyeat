@@ -3,7 +3,7 @@
 [.chapter-synopsis]
 * His diligence in attending meetings
 * The delight and profit experienced in keeping near to the power of Truth
-* Is moved to speak in the public places of worship at Aspetry, Lortont Brigham
+* Is moved to speak in the public places of worship at Aspetry, Lorton, Brigham
 * Is committed to Carlisle jail
 * In 1658 travels into Scotland; and in 1659 into Ireland.
 
@@ -99,7 +99,7 @@ chosen and elected in God`'s covenant,
 and that comes rightly and lawfully to eat of those holy things,
 and so to partake of the sanctified holy food.
 This I did observe;
-and therefore the stranger is not to come nigh and this was signified
+and therefore the stranger is not to come nigh; and this was signified
 in the figure--"`The stranger was not to eat of the passover.`"
 Ex. 12:43; and the command of God was to Aaron by Moses,
 "`That no stranger should eat of the holy things,`" etc., Lev. 22:10.
@@ -469,7 +469,7 @@ though sometimes we were moved to part for the service`'s sake for a little time
 and came together again. The Lord gave us sweet concord and peace in all our travels;
 for I do not remember that we ever were angry or
 grieved one at the other in all that time.
-"`We went down to Londonderry together; and when we came there,
+We went down to Londonderry together; and when we came there,
 it was soon discovered what we were, and the people were unwilling to receive us,
 or to let us have lodging for our money.
 We were at their great steeplehouse on first-day,
@@ -543,7 +543,10 @@ In which, my dear Friends, I have you often in my remembrance,
 to my joy and gladness of heart; for you in the Lord are my rejoicing many times,
 when all other comforts are taken from me; but only that, in which I feel and enjoy you,
 wherein our unity, life and love stand,
-wherein I remain Your brother in my measure received,
+wherein I remain,
+
+[.signed-section-closing]
+Your brother in my measure received,
 
 [.signed-section-signature]
 John Burnyeat

@@ -182,7 +182,7 @@ I say, for this end has the God of wisdom in his love reached unto you in that c
 with the rest of this age, that have waited for his salvation,
 and have sought the rich things of his kingdom in his own way.
 And now I am satisfied, that many of you in your measures,
-can set my seal to the truth of Christ`'s words, who said,
+can seal to the truth of Christ`'s words, who said,
 '`Seek and you shall find;`' for as He is faithful that has promised,
 even so we have found his words sure and true.
 And now my Friends, seeing it is certainly so, as many can witness,
@@ -309,7 +309,7 @@ that so the offense of the cross might cease,
 or suffering for the gospel might be avoided.
 
 Now this difference still continuing, and they abiding obstinate,
-and not willing to receive advice, or bear the judgment in the Truth placed upon them.
+and not willing to receive advice, or bear the judgment in the Truth placed upon them,
 Friends in condescension, to see if they could be gained,
 appointed a meeting at Draw-well near Sedbergh, that they might have another opportunity,
 and be heard what they could further say.
@@ -432,7 +432,7 @@ that which quickened and raised us from the dead in years past,
 through which we live unto God; and as we keep in the same,
 we shall forever be accepted by him, and be well pleasing in his sight.
 But out of that you know, none shall be regarded by Him, though you might do much;
-for he did not regard them in the days old for all they could do,
+for he did not regard them in the days of old for all they could do,
 that did not keep in the life of righteousness, though they might go far,
 even to the covering of the altar with tears.
 
@@ -526,7 +526,7 @@ John Burnyeat.
 === A paper of John Burnyeat`'s, that came to hand since his works were printed.
 
 [.signed-section-context-open]
-The twenty-seventh of the Eighth month, 1667.
+The twenty-seventh of the Eighth month, 1677.
 
 In the morning,
 as I was laying upon my bed,
@@ -713,14 +713,14 @@ because the Lord has rejected them.
 So the Lord God keep and preserve you all in that which was from the beginning,
 and will endure unto the end, that in that you may flourish and grow,
 as the lily of the valley, and the tree by the rivers of water.
-This is the desire of my soul for you all, who truly loves you in the love of God,
+This is the desire of my soul for you all, who truly love you in the love of God,
 wherein I remain one with you, and am your brother in the Truth,
 
 [.signed-section-signature]
 John Burnyeat.
 
 [.signed-section-context-close]
-London, the 10th of the Third month, 1667
+London, the 10th of the Third month, 1677
 
 --
 
@@ -749,7 +749,7 @@ This reward the Lord`'s servants received at their hands,
 for their love and good will to the souls of people.
 
 John Burnyeat`'s horse died within an hour and a half after seizure;
-and the other Friend`'s died in the informer`'s hands within six month time.
+and the other Friend`'s died in the informer`'s hands within six months`' time.
 
 [.embedded-content-document.epistle]
 --
@@ -1016,9 +1016,6 @@ in which we have believed.
 [.signed-section-signature]
 John Burnyeat
 
-[.signed-section-context-close]
-London, 1680
-
 --
 
 [.asterism]
@@ -1026,6 +1023,9 @@ London, 1680
 
 [.embedded-content-document.epistle]
 --
+
+[.signed-section-context-open]
+London, 1680.
 
 [.salutation]
 Dear Friends,
@@ -1185,9 +1185,6 @@ and therein I remain, your friend and brother.
 [.signed-section-signature]
 John Burnyeat
 
-[.signed-section-context-close]
-Hartford, 19th of the Fourth month, 1682
-
 --
 
 [.asterism]
@@ -1195,6 +1192,9 @@ Hartford, 19th of the Fourth month, 1682
 
 [.embedded-content-document.letter]
 --
+
+[.signed-section-context-open]
+Hartford, 19th of the Fourth month, 1682.
 
 [.salutation]
 Dear Friends,
@@ -1338,7 +1338,7 @@ John Burnyeat
 --
 
 [.letter-heading]
-An Epistle to Friends of Bristol, directed to a C. J.
+An Epistle to Friends of Bristol, directed to C. J.
 
 [.signed-section-context-open]
 Eaglesfield, Cumberland, 1st of the Sixth month, 1682.
